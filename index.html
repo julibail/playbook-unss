@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Playbook IA · UNSS — Téléchargement</title>
+<style>
+:root{
+  --marine:#16161a; --ink-2:#5a5b63;
+  --bleu:#1735a0; --terre:#d80a3c; --terre-d:#a30b30;
+  --paper:#f7f6f0; --paper-2:#fdfdfa; --creme:#e9ecf5;
+  --display:'Avenir Next Condensed','Arial Narrow',Impact,'Franklin Gothic Medium',sans-serif;
+  --sans:'Futura','Avenir Next','Avenir','Century Gothic','Trebuchet MS',sans-serif;
+  --hand:'Bradley Hand','Segoe Print','Noteworthy','Marker Felt','Comic Sans MS',cursive;
+  --shadow-md:4px 6px 0 rgba(22,22,26,.14); --shadow-lg:7px 10px 0 rgba(22,22,26,.16);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+body{margin:0; font-family:var(--sans); font-size:1.0625rem; line-height:1.55; color:var(--marine);
+  background:var(--paper); -webkit-font-smoothing:antialiased; padding:24px 16px 64px}
+.wrap{max-width:720px; margin:0 auto}
+.sheet{position:relative; background:var(--paper-2); border:2px solid var(--marine); border-radius:var(--radius);
+  box-shadow:var(--shadow-lg); padding:40px 32px 48px; margin-bottom:28px}
+.sheet::after{content:""; position:absolute; inset:6px; border:1px solid rgba(22,22,26,.30); border-radius:10px; pointer-events:none}
+.kicker{font-family:var(--display); text-transform:uppercase; letter-spacing:.12em; font-size:.8125rem; color:var(--terre-d); font-weight:700}
+h1{font-family:var(--display); font-weight:700; text-transform:uppercase; letter-spacing:.02em;
+  font-size:clamp(1.9rem,6vw,2.75rem); line-height:1.06; margin:8px 0 12px}
+h2{font-family:var(--display); font-weight:700; font-size:1.375rem; margin:0 0 12px}
+p{margin:0 0 12px}
+.lead{font-size:1.25rem; color:var(--ink-2); line-height:1.45}
+.muted{color:var(--ink-2)} .sm{font-size:.9375rem}
+.hand{font-family:var(--hand); color:var(--terre-d); font-size:1.1rem}
+.btn{display:inline-block; position:relative; z-index:1; background:var(--terre); color:#fff; text-decoration:none;
+  font-family:var(--display); font-weight:700; text-transform:uppercase; letter-spacing:.06em;
+  font-size:1.25rem; padding:16px 28px; border:2px solid var(--marine); border-radius:12px;
+  box-shadow:var(--shadow-md); margin:12px 0 4px}
+.btn:hover{background:var(--terre-d)}
+.btn-sub{display:block; margin-top:8px}
+.btn2{display:inline-block; position:relative; z-index:1; color:var(--bleu); text-decoration:none; font-weight:700;
+  border-bottom:2px solid var(--bleu); padding-bottom:1px}
+ol.steps{padding-left:0; list-style:none; counter-reset:step; margin:16px 0 0}
+ol.steps li{counter-increment:step; position:relative; padding:0 0 18px 52px}
+ol.steps li::before{content:counter(step); position:absolute; left:0; top:0;
+  width:34px; height:34px; border-radius:50%; background:var(--bleu); color:#fff;
+  font-family:var(--display); font-weight:700; font-size:1.1rem; display:flex; align-items:center; justify-content:center}
+.alert{background:var(--creme); border:2px solid var(--bleu); border-radius:10px; padding:14px 16px; margin:12px 0}
+.alert b{color:var(--bleu)}
+footer{text-align:center; color:var(--ink-2); font-size:.8125rem; margin-top:8px}
+@media(max-width:520px){ .sheet{padding:28px 18px 36px} }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="sheet">
+    <div class="kicker">Formation IA · UNSS Direction nationale</div>
+    <h1>Playbook IA<br>Fête du Sport</h1>
+    <p class="lead">Récupérez le playbook de la formation sous forme d'application : tout fonctionne hors ligne, rien à installer.</p>
+    <a class="btn" href="https://github.com/julibail/playbook-unss/releases/download/v1.0.0/Playbook-UNSS-Fete-du-Sport.exe" download>⬇&nbsp; Télécharger l'application Windows</a>
+    <span class="btn-sub muted sm">Fichier <b>.exe</b> · environ 71&nbsp;Mo · version 1.0.0 · aucune installation requise</span>
+    <p style="margin-top:20px">Sur Mac, ou si votre poste bloque les téléchargements&nbsp;: <a class="btn2" href="playbook-UNSS-fete-du-sport.html">ouvrir la version navigateur</a> (identique, s'ouvre dans n'importe quel navigateur).</p>
+  </div>
+
+  <div class="sheet">
+    <h2>Comment lancer l'application</h2>
+    <ol class="steps">
+      <li><b>Téléchargez</b> le fichier avec le bouton rouge ci-dessus, puis ouvrez votre dossier <i>Téléchargements</i>.</li>
+      <li><b>Double-cliquez</b> sur <i>Playbook-UNSS-Fete-du-Sport.exe</i>. Le premier lancement peut prendre quelques secondes.</li>
+      <li>Si Windows affiche un écran bleu «&nbsp;<b>Windows a protégé votre ordinateur</b>&nbsp;»&nbsp;: c'est normal, l'application n'est simplement pas encore référencée chez Microsoft.
+        <div class="alert">Cliquez sur <b>«&nbsp;Informations complémentaires&nbsp;»</b> (petit lien sous le texte), puis sur le bouton <b>«&nbsp;Exécuter quand même&nbsp;»</b>.</div>
+      </li>
+      <li><b>C'est tout&nbsp;!</b> Le playbook s'ouvre dans sa propre fenêtre et fonctionne sans connexion internet.</li>
+    </ol>
+    <p class="hand">Astuce : gardez le fichier .exe, vous pourrez le relancer quand vous voulez, même hors ligne.</p>
+  </div>
+
+  <footer>Formation animée par Julie Baillon · FYVE — questions&nbsp;: votre formatrice</footer>
+</div>
+</body>
+</html>
